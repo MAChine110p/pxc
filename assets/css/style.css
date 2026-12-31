@@ -205,9 +205,9 @@ a{color:inherit}
 
 .cols{
   display:flex;
-  gap:10px;
+  gap:32px;
   width:100%;
-  max-width:900px;
+  max-width:620px;
   align-items:flex-start;
 }
 
@@ -620,7 +620,6 @@ em,
 /* ── responsive ──────────────────────────────────────────── */
 @media (max-width:1199px){
   .body-wrap{padding:0 60px 120px}
-  .cols{max-width:760px}
   .avatar{width:200px;height:200px}
   .avatar::after{font-size:9px}
 }
@@ -660,7 +659,6 @@ em,
     margin:16px 0;
   }
   .avatar::after{content:"portrait";font-size:9px;letter-spacing:.1em}
-  .col.projects{order:2}
 
   .page{padding:110px 22px 100px}
   .page-head{margin-bottom:34px}
