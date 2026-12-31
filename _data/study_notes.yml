@@ -1,0 +1,516 @@
+- id: programming
+  title: 编程
+  courses:
+  - title: Berkeley CS61A · 程序构造
+    notes:
+    - title: l2
+      url: /blog/study-notes/programming-4e4e0bb9f2/
+      external: false
+    - title: l3
+      url: /blog/study-notes/programming-93ee11b84f/
+      external: false
+  - title: Stanford CS106B · C++ 抽象编程
+    notes:
+    - title: L3
+      url: /blog/study-notes/programming-ceb7187f91/
+      external: false
+    - title: CS106B 测试、向量与网格 --- CS106B Testing, Vectors, and Grids
+      url: https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1268/lectures/04-vector-grid/
+      external: true
+    - title: L05 有序抽象数据类型：Grid、GridLocation、Queue 与 Stack
+      url: /blog/study-notes/programming-d7546bb38c/
+      external: false
+    - title: note
+      url: /blog/study-notes/programming-1eac83560e/
+      external: false
+    - title: L06 无序抽象数据类型：Set 与 Map
+      url: /blog/study-notes/programming-38e4da8e39/
+      external: false
+    - title: CS106B 第7讲｜带时间轴讲稿
+      url: /blog/study-notes/programming-1e398c58b6/
+      external: false
+    - title: L07 使用抽象：单词接龙与广度优先搜索
+      url: /blog/study-notes/programming-dd086345cc/
+      external: false
+    - title: L08 大 O 表示法与算法分析
+      url: /blog/study-notes/programming-5b9a26a5df/
+      external: false
+    - title: CS106B 完美数 --- CS106B Perfect numbers
+      url: https://web.stanford.edu/class/archive/cs/cs106b/cs106b.1208/assignments/assign1/perfect
+      external: true
+  - title: Stanford CS106L · 现代 C++
+    notes:
+    - title: 第一课
+      url: /blog/study-notes/programming-47106d862c/
+      external: false
+    - title: 第二课-流
+      url: /blog/study-notes/programming-32777f18bc/
+      external: false
+    - title: 第三课类型与流
+      url: /blog/study-notes/programming-43f5e30cd2/
+      external: false
+    - title: 第四课Overview of STl
+      url: /blog/study-notes/programming-c15cb9366b/
+      external: false
+    - title: C++ STL 教程 | 菜鸟教程
+      url: https://www.runoob.com/cplusplus/cpp-stl-tutorial.html
+      external: true
+    - title: STL 容器简介
+      url: https://oi-wiki.org/lang/csl/container/
+      external: true
+    - title: 【斯坦福】cs106L:C++标准库编程 - 阅读笔记
+      url: https://note.cyub.vip/cs106L/#_46
+      external: true
+  - title: JSON
+    notes:
+    - title: JSON 快速入门：数据类型、取值路径与转义
+      url: /blog/study-notes/programming-c8747f4169/
+      external: false
+  - title: MIT 6.10L · 计算机导论与 Python
+    notes:
+    - title: l1
+      url: /blog/study-notes/programming-ce8681294c/
+      external: false
+    - title: L04
+      url: /blog/study-notes/programming-4b4f5c2e43/
+      external: false
+    - title: L05
+      url: /blog/study-notes/programming-d335e465bb/
+      external: false
+    - title: L06
+      url: /blog/study-notes/programming-4a3771f649/
+      external: false
+    - title: 习题集1：复利
+      url: /blog/study-notes/programming-c9fe60eaca/
+      external: false
+  - title: 基础语法
+    notes:
+    - title: python引用，拷贝
+      url: /blog/study-notes/programming-dde5780108/
+      external: false
+    - title: 模块导入
+      url: /blog/study-notes/programming-300e4c8327/
+      external: false
+    - title: 自定义库
+      url: /blog/study-notes/programming-7ae3934512/
+      external: false
+  - title: 生成式软件工程
+    notes:
+    - title: L01
+      url: /blog/study-notes/programming-ef253fb0e4/
+      external: false
+    - title: 需求和架构（1）：从需求爆炸到 event sourcing
+      url: /blog/study-notes/programming-87b181d028/
+      external: false
+  - title: C++
+    notes:
+    - title: C++ 理论知识系统梳理
+      url: /blog/study-notes/programming-ad7d979848/
+      external: false
+- id: math
+  title: 数学
+  courses:
+  - title: MIT 18.01 · 单变量微积分
+    notes:
+    - title: MIT—单变量微积分笔记01 导数、斜率、速率和变化率
+      url: https://zhuanlan.zhihu.com/p/46688904
+      external: true
+    - title: MIT—单变量微积分笔记03 求导公式
+      url: https://zhuanlan.zhihu.com/p/46730663
+      external: true
+    - title: MIT—单变量微积分笔记04 链式法则与高阶导数
+      url: https://zhuanlan.zhihu.com/p/46737481
+      external: true
+  - title: MIT 18.02 · 多变量微积分
+    notes:
+    - title: 8.等值面，偏导与切平面
+      url: https://banxian-w.com/article/2022/4/17/2108.html
+      external: true
+    - title: MIT 18.02 多变量微积分笔记总目录_mit18.02
+      url: https://blog.csdn.net/qq_41871826/article/details/91601750
+      external: true
+    - title: 多变量微积分笔记（2）——多元函数及其微分_多元函数等高线
+      url: https://blog.csdn.net/qq_41871826/article/details/92408443
+      external: true
+    - title: 非数学系：多元函数微分学基础及应用(素养篇)
+      url: https://zhuanlan.zhihu.com/p/1889954418604110723
+      external: true
+- id: deep-learning
+  title: 机器学习与深度学习
+  courses:
+  - title: Stanford CS231n · 计算机视觉与深度学习
+    notes:
+    - title: 图像分类与线性分类器
+      url: /blog/study-notes/deep-learning-2b8714e379/
+      external: false
+    - title: 第一课导论
+      url: /blog/study-notes/deep-learning-67fa3f60b6/
+      external: false
+    - title: CS231n L02 · 图像分类与线性分类器
+      url: /blog/study-notes/deep-learning-c6c0efbde1/
+      external: false
+    - title: CS231n L04 · 反向传播
+      url: /blog/study-notes/deep-learning-ffd501fd4f/
+      external: false
+    - title: CS231n L08：注意力与 Transformer
+      url: /blog/study-notes/deep-learning-6299a3adb7/
+      external: false
+    - title: CS231n L09：检测、分割与可视化
+      url: /blog/study-notes/deep-learning-a91ffbaddd/
+      external: false
+    - title: CS231n L13 生成模型（一）
+      url: /blog/study-notes/deep-learning-41df0e728d/
+      external: false
+    - title: CS231n L14 生成模型（二）
+      url: /blog/study-notes/deep-learning-25f39080af/
+      external: false
+  - title: 扩散模型
+    notes:
+    - title: Stable Diffusion 三元件｜李宏毅 2023 精读笔记
+      url: /blog/study-notes/deep-learning-885b1e6508/
+      external: false
+    - title: 扩散模型数学原理（一）：DDPM 算法里的玄机｜李宏毅 2023 精读笔记
+      url: /blog/study-notes/deep-learning-ac04239e14/
+      external: false
+    - title: 扩散模型（Diffusion Model）｜李宏毅 2023 精读笔记
+      url: /blog/study-notes/deep-learning-cb79ce7262/
+      external: false
+  - title: 术语小炒
+    notes:
+    - title: logits
+      url: /blog/study-notes/deep-learning-b9e4b8eb17/
+      external: false
+    - title: ModuleList
+      url: /blog/study-notes/deep-learning-17a9c8a28c/
+      external: false
+    - title: transformer位置编码
+      url: /blog/study-notes/deep-learning-632511de2e/
+      external: false
+  - title: 李宏毅机器学习
+    notes:
+    - title: 1.预测
+      url: /blog/study-notes/deep-learning-dde2abf4c6/
+      external: false
+  - title: 李宏毅生成式人工智能导论
+    notes:
+    - title: 2上下文工程
+      url: /blog/study-notes/deep-learning-30b642067a/
+      external: false
+  - title: 李沐动手学深度学习
+    notes:
+    - title: 1.1速查手册
+      url: /blog/study-notes/deep-learning-f9471ba79b/
+      external: false
+    - title: 2.6概率
+      url: /blog/study-notes/deep-learning-21ea27b802/
+      external: false
+    - title: 6.1数据操作
+      url: /blog/study-notes/deep-learning-30a5b98180/
+      external: false
+    - title: 7.2数据操作实现
+      url: /blog/study-notes/deep-learning-58ef7b4aa7/
+      external: false
+    - title: 9.4数据操作
+      url: /blog/study-notes/deep-learning-6d3cbfc33d/
+      external: false
+    - title: 10.1线性代数
+      url: /blog/study-notes/deep-learning-184a9202c5/
+      external: false
+    - title: 14.1矩阵计算
+      url: /blog/study-notes/deep-learning-c71e27075c/
+      external: false
+    - title: 16.1自动求导 1
+      url: /blog/study-notes/deep-learning-bce700acdd/
+      external: false
+    - title: 16.1自动求导
+      url: /blog/study-notes/deep-learning-ec01249be6/
+      external: false
+    - title: 17.2自动求导实现
+      url: /blog/study-notes/deep-learning-15c58471ef/
+      external: false
+    - title: 19.1线性回归
+      url: /blog/study-notes/deep-learning-3de0719e28/
+      external: false
+    - title: 20.2基础优化算法
+      url: /blog/study-notes/deep-learning-6f584de8cb/
+      external: false
+    - title: 24.1-softmax回归
+      url: /blog/study-notes/deep-learning-5bc87a4c69/
+      external: false
+  - title: 机器学习与深度学习
+    notes:
+    - title: 注意力发展
+      url: /blog/study-notes/deep-learning-071f5fbea7/
+      external: false
+  - title: 深度学习
+    notes:
+    - title: softMAX回归
+      url: /blog/study-notes/deep-learning-aa98b6104f/
+      external: false
+    - title: 交叉熵
+      url: /blog/study-notes/deep-learning-97e1e915f5/
+      external: false
+    - title: 激活函数的作用，引入非线性
+      url: /blog/study-notes/deep-learning-f30a2c0335/
+      external: false
+    - title: 线性回归
+      url: /blog/study-notes/deep-learning-71335a333c/
+      external: false
+- id: robotics
+  title: 机器人学习
+  courses:
+  - title: CMU 16-831 · 机器人学习导论
+    notes:
+    - title: L01 课程导论：什么是机器人学习，以及它为什么独特
+      url: /blog/study-notes/robotics-f1e85f902c/
+      external: false
+  - title: 具身科研
+    notes:
+    - title: 1.1具身智能系统关键词
+      url: /blog/study-notes/robotics-11fdb3a245/
+      external: false
+    - title: 1.2操作综述
+      url: /blog/study-notes/robotics-17e1bedd88/
+      external: false
+  - title: Fast-RUA
+    notes:
+    - title: Fast-RUA：让每个具身同学都能训练 RUA，实时部署
+      url: /blog/study-notes/robotics-3bb546aaf3/
+      external: false
+    - title: Fast-RUA｜Lumina Talk 第51期图文笔记
+      url: /blog/study-notes/robotics-8241b0a792/
+      external: false
+  - title: LeRobot 与 LingBot-VLA
+    notes:
+    - title: 速通具身智能毕业论文：LeRobot × LingBot-VLA 后训练全流程
+      url: /blog/study-notes/robotics-0890ab0708/
+      external: false
+- id: agents
+  title: 智能体与软件工程
+  courses:
+  - title: CMU 11-768
+    notes:
+    - title: CMU 11-768 L02：工具使用（Tool Use）
+      url: /blog/study-notes/agents-b27bf34b97/
+      external: false
+    - title: 课程总结
+      url: /blog/study-notes/agents-3b54c21753/
+      external: false
+    - title: CMU 11-768 L03：长上下文（精读笔记）
+      url: /blog/study-notes/agents-003aa2aa55/
+      external: false
+    - title: CMU 11-768 L03：长上下文（Long Context）· 结构化全文
+      url: /blog/study-notes/agents-6e9267a947/
+      external: false
+  - title: Stanford CS146S
+    notes:
+    - title: L02 解剖现代编码智能体的 Harness：工具、系统提示与上下文工程
+      url: /blog/study-notes/agents-6dfd483ab6/
+      external: false
+    - title: L03 高级提示与复杂代码库的上下文工程：REPIT 与规格驱动工程
+      url: /blog/study-notes/agents-9da937e51a/
+      external: false
+  - title: Stanford CS329Z
+    notes:
+    - title: 斯坦福 CS329Z｜Terminal-Bench 与 Harbor 精读笔记
+      url: /blog/study-notes/agents-97f051328b/
+      external: false
+  - title: Harbor
+    notes:
+    - title: 如何用 Harbor 在真实任务上测试智能体
+      url: /blog/study-notes/agents-8ae0be9a05/
+      external: false
+- id: llm
+  title: 大语言模型
+  courses:
+  - title: Stanford CS336 · 从零构建大语言模型
+    notes:
+    - title: CS336 L1 笔记：课程概览与分词（2026 中配实录整理）
+      url: /blog/study-notes/llm-bb37880187/
+      external: false
+    - title: 模块 01 · 语言模型基础与分词架构工程
+      url: https://github.com/LINJIANG12/video2book-courses/blob/main/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E5%A4%A7%E6%A8%A1%E5%9E%8B/Stanford-CS336-%E4%BB%8E%E5%A4%B4%E6%9E%84%E5%BB%BA%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/textbooks/%E6%A8%A1%E5%9D%9701_%E5%8D%B7%E4%B8%80%EF%BC%9A%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%9F%BA%E7%A1%80%E4%B8%8E%E5%88%86%E8%AF%8D%E6%9E%B6%E6%9E%84%E5%B7%A5%E7%A8%8B_%E7%B2%BE%E8%AF%BB%E5%85%A8%E4%B9%A6.md
+      external: true
+    - title: P01 课程概览与分词：为什么从零构建，以及 BPE 如何把字节变成 token
+      url: /blog/study-notes/llm-787977c02b/
+      external: false
+    - title: 笔记01_大语言模型基础理念与分词器底层架构_笔记
+      url: /blog/study-notes/llm-00ba9ad9be/
+      external: false
+    - title: 'CS336 L2 · x: (3, 8)，其中 8 = head(2) × hidden1(4)'
+      url: /blog/study-notes/llm-88e483e2f0/
+      external: false
+    - title: P02 资源核算：张量、浮点精度、einops、算术强度与 6ND
+      url: /blog/study-notes/llm-fffb053f7f/
+      external: false
+    - title: 本讲核心
+      url: /blog/study-notes/llm-3f270eee30/
+      external: false
+    - title: 算术强度与瓶颈判定（补充）
+      url: /blog/study-notes/llm-4f050fe232/
+      external: false
+    - title: 算术强度与瓶颈判定
+      url: /blog/study-notes/llm-57c614318f/
+      external: false
+    - title: CS336 L3
+      url: /blog/study-notes/llm-aa4df59b58/
+      external: false
+    - title: 模块02 卷二：现代 Transformer 架构与高效注意力机制 精读全书
+      url: https://github.com/LINJIANG12/video2book-courses/blob/main/%E8%AE%A1%E7%AE%97%E6%9C%BA/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E5%A4%A7%E6%A8%A1%E5%9E%8B/Stanford-CS336-%E4%BB%8E%E5%A4%B4%E6%9E%84%E5%BB%BA%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/textbooks/%E6%A8%A1%E5%9D%9702_%E5%8D%B7%E4%BA%8C%EF%BC%9A%E7%8E%B0%E4%BB%A3%20Transformer%20%E6%9E%B6%E6%9E%84%E4%B8%8E%E9%AB%98%E6%95%88%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%9C%BA%E5%88%B6_%E7%B2%BE%E8%AF%BB%E5%85%A8%E4%B9%A6.md
+      external: true
+    - title: 对比 Pre LN 与 Post LN
+      url: /blog/study-notes/llm-969d8229e1/
+      external: false
+    - title: CS336 L4 · 有分歧：一半 lane 走 if，另一半空等
+      url: /blog/study-notes/llm-1a4d05f70f/
+      external: false
+    - title: CS336 L5
+      url: /blog/study-notes/llm-9d87d62d50/
+      external: false
+    - title: CS336 L6 · ① all-reduce：先 reduce 再广播
+      url: /blog/study-notes/llm-690ed5e064/
+      external: false
+    - title: CS336 L7
+      url: /blog/study-notes/llm-4f36b98d9c/
+      external: false
+    - title: CS336 L8 笔记：缩放定律基础（从 NN 到 Chinchilla）
+      url: /blog/study-notes/llm-3728a89d8f/
+      external: false
+    - title: CS336 L9 笔记：推理——为什么生成比训练难，以及怎么把它变快
+      url: /blog/study-notes/llm-3098835aea/
+      external: false
+    - title: CS336 L10 笔记：进阶缩放定律——μP、WSD、优化器与超参数怎么随规模动
+      url: /blog/study-notes/llm-0bf164c411/
+      external: false
+    - title: CS336 L11 笔记：评估——从抽象概念到具体指标
+      url: /blog/study-notes/llm-0cff4c7dfd/
+      external: false
+    - title: CS336 L12 笔记：预训练数据——从互联网到可训练的 token
+      url: /blog/study-notes/llm-c329ffe976/
+      external: false
+    - title: P15 中期训练与后训练：SFT、RLHF、PPO 与 DPO
+      url: /blog/study-notes/llm-8428708aa7/
+      external: false
+    - title: Stanford CS336 第 16 讲｜后训练：可验证奖励强化学习（RLVR）
+      url: /blog/study-notes/llm-dc2777c42d/
+      external: false
+    - title: 模块03_卷三：硬件加速、自定义内核与并行训练体系（上）_精读全书
+      url: https://github.com/LINJIANG12/video2book-courses
+      external: true
+  - title: 大语言模型后训练
+    notes:
+    - title: 第 01 集｜后训练导读：微调与强化学习
+      url: /blog/study-notes/llm-5e8ed2c359/
+      external: false
+    - title: 第 03 集｜后训练在 LLM 训练流程中的位置
+      url: /blog/study-notes/llm-8625d29c6c/
+      external: false
+    - title: 第 04 集｜微调与强化学习背后的直觉
+      url: /blog/study-notes/llm-d5f95f26e0/
+      external: false
+    - title: 第 07 集｜安全对齐：RLAIF 与宪法式 AI
+      url: /blog/study-notes/llm-cebdb1570b/
+      external: false
+    - title: 第 08 集｜后训练实战：DeepSeek-R1、Qwen 与 Llama
+      url: /blog/study-notes/llm-9d50f9461c/
+      external: false
+    - title: 第 09 集｜后训练数据：样本格式、数据切分与防泄漏
+      url: /blog/study-notes/llm-ab2626666e/
+      external: false
+    - title: 第 10 集｜数据：令牌、分词器与嵌入
+      url: /blog/study-notes/llm-ed54cec9bf/
+      external: false
+    - title: 第 11 集｜微调数学：交叉熵、损失掩码与教师强制
+      url: /blog/study-notes/llm-9eade76470/
+      external: false
+    - title: 第 12 集｜微调数学：梯度、反向传播与优化器
+      url: /blog/study-notes/llm-867d223cea/
+      external: false
+    - title: 第 13 集｜微调超参数：学习率、epoch 与批次大小
+      url: /blog/study-notes/llm-a676dac4a4/
+      external: false
+    - title: 第 14 集｜微调超参数：损失曲线与可复现调参
+      url: /blog/study-notes/llm-c4dd543c96/
+      external: false
+    - title: 第 15 集｜参数高效微调：LoRA 与适配器
+      url: /blog/study-notes/llm-1d42a0b470/
+      external: false
+    - title: 第 16 集｜奖励与偏好学习：验证器、奖励模型与 RLHF
+      url: /blog/study-notes/llm-b914dc4f51/
+      external: false
+    - title: 第 18 集｜强化学习：PPO 与 GRPO 的优势估计与裁剪
+      url: /blog/study-notes/llm-baed632b0f/
+      external: false
+  - title: 监督微调
+    notes:
+    - title: SFT
+      url: /blog/study-notes/llm-622746d11f/
+      external: false
+- id: systems
+  title: 机器学习系统
+  courses:
+  - title: CMU 10-414/714 · 深度学习系统
+    notes:
+    - title: CMU 10-414/714 深度学习系统 · 课程索引
+      url: /blog/study-notes/systems-8451db4710/
+      external: false
+    - title: CMU 10-414 L1
+      url: /blog/study-notes/systems-f978711098/
+      external: false
+    - title: CMU 10-414 L2
+      url: /blog/study-notes/systems-60c6d4ecca/
+      external: false
+    - title: CMU 10-414 L3
+      url: /blog/study-notes/systems-d56002c2e2/
+      external: false
+    - title: CMU 10-414 L3（P4 字幕实录版）
+      url: /blog/study-notes/systems-78b5618987/
+      external: false
+    - title: CMU 10-414 L4
+      url: /blog/study-notes/systems-5bd117f8ff/
+      external: false
+- id: reinforcement-learning
+  title: 强化学习
+  courses:
+  - title: Berkeley CS 185/285 · 深度强化学习
+    notes:
+    - title: CS 185/285 L01 强化学习导论
+      url: /blog/study-notes/reinforcement-learning-1d113e7943/
+      external: false
+  - title: 强化学习
+    notes:
+    - title: 强化学习入门：用三层结构拆开 RL
+      url: /blog/study-notes/reinforcement-learning-ac266ddf7b/
+      external: false
+    - title: 强化学习原理：从 MDP 到策略梯度再到 PPO / GRPO
+      url: /blog/study-notes/reinforcement-learning-62970a0fd1/
+      external: false
+    - title: 【大白话03】一文理清强化学习RL基本原理 | 原理图解+公式推导
+      url: /blog/study-notes/reinforcement-learning-1bd64e19cd/
+      external: false
+    - title: 【强化学习】超简单！一小时带你完全入门
+      url: /blog/study-notes/reinforcement-learning-d0265558cf/
+      external: false
+  - title: 代码实战
+    notes:
+    - title: 【零基础友好】【代码实战】从强化学习的基本概念到Q-learning算法 含代码讲解 含贝尔曼公式、贝尔曼最优公式的推导
+      url: /blog/study-notes/reinforcement-learning-c6f6cdfb6d/
+      external: false
+    - title: 公式汇总
+      url: /blog/study-notes/reinforcement-learning-0795826f3c/
+      external: false
+  - title: MIT 6.4210 · 机器人操作
+    notes:
+    - title: 【极致中配】MIT6.4210 机器人操作 Robotic Manipulation, Fall 2023
+      url: /blog/study-notes/reinforcement-learning-ed469eb4b5/
+      external: false
+  - title: 李宏毅 · 强化学习
+    notes:
+    - title: 强化学习（Reinforcement Learning）｜李宏毅 精读笔记
+      url: /blog/study-notes/reinforcement-learning-223df854ff/
+      external: false
+  - title: DR02 人形机器人运控
+    notes:
+    - title: DR02 人形机器人行走控制｜强化学习精读笔记
+      url: /blog/study-notes/reinforcement-learning-437a5d1826/
+      external: false
