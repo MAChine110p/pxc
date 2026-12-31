@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<article class="page article study-article">
+  <a class="back" href="{{ '/blog/study-notes/' | relative_url }}">← 返回学习笔记</a>
+  <header class="page-head">
+    <p class="kicker">{{ page.course | escape }}</p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.source_url %}<p><a class="study-source" href="{{ page.source_url | escape }}">查看课程来源 ↗</a></p>{% endif %}
+  </header>
+  <div class="prose">{{ content }}</div>
+</article>
+<script>
+  window.MathJax = {
+    tex: { packages: {'[+]': ['ams']}, inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
+    options: { ignoreHtmlClass: '.*', processHtmlClass: 'prose' }
+  };
+  document.querySelectorAll('.study-article script[type^="math/tex"]').forEach(function (node) {
+    const display = node.type.includes('mode=display');
+    node.replaceWith(document.createTextNode(
+      (display ? '\\[' : '\\(') + node.textContent + (display ? '\\]' : '\\)')
+    ));
+  });
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>

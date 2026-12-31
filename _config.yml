@@ -28,6 +28,8 @@ author:
   intro: "关注机器学习、计算机视觉与智能系统，持续把学习转化为实践。"
 
 collections:
+  study_notes:
+    output: true
   pages:
     output: true
     permalink: /:name/

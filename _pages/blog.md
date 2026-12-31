@@ -10,6 +10,11 @@ permalink: /blog/
     <p class="lead">写下正在思考的事，让想法有处可去。</p>
   </header>
 
+  <section class="study-blog-section" aria-labelledby="study-blog-title">
+    <h2 id="study-blog-title"><a href="{{ '/blog/study-notes/' | relative_url }}">学习笔记 <span aria-hidden="true">↗</span></a></h2>
+    <p>按课程浏览编程、数学、机器学习与机器人学习笔记。</p>
+  </section>
+
   {% if site.posts.size > 0 %}
   <div class="list fade" data-delay="1">
     {% for post in site.posts %}
