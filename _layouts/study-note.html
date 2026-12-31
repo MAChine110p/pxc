@@ -13,7 +13,7 @@ layout: default
 <script>
   window.MathJax = {
     tex: { packages: {'[+]': ['ams']}, inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']], processEscapes: true },
-    options: { ignoreHtmlClass: '.*', processHtmlClass: 'prose' }
+    options: { processHtmlClass: 'prose' }
   };
   document.querySelectorAll('.study-article script[type^="math/tex"]').forEach(function (node) {
     const display = node.type.includes('mode=display');
